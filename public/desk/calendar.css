@@ -1,0 +1,21 @@
+.efm-calendar-field{min-width:0}
+.efm-date-controls{display:flex;align-items:center;flex-wrap:wrap;gap:.45rem}
+.efm-date-trigger{font-variant-numeric:tabular-nums;white-space:nowrap;gap:.5rem}
+.efm-date-trigger .icon{color:var(--red)}
+.efm-date-controls input[type=time]{width:auto;min-width:6.2rem;min-height:42px}
+#efm-calendar-dialog{position:absolute;inset:auto;margin:0;z-index:20;width:min(23rem,calc(100% - 1.5rem));max-height:calc(100dvh - 2rem);overflow:auto;padding:1rem;border:1px solid var(--line);border-radius:14px;color:var(--ink);box-shadow:0 12px 42px #20212b29}
+#efm-calendar-dialog::backdrop{background:#1b1c215c}
+#efm-calendar-dialog header,.efm-month-nav,#efm-calendar-dialog footer{display:flex;align-items:center;justify-content:space-between;gap:.4rem}
+#efm-calendar-dialog header{padding-bottom:.65rem;border-bottom:1px solid var(--line)}
+#efm-calendar-dialog h2{font-size:1rem}
+#efm-calendar-dialog header button{font-size:1.45rem}
+#efm-calendar-dialog button{min-height:40px;padding:.32rem .5rem}
+.efm-month-nav{margin:.65rem 0}
+.efm-month-nav strong{font-size:1.18rem}
+#efm-calendar-dialog header button,.efm-month-nav button,.efm-month-days button{background:transparent;border:1px solid transparent}
+.efm-weekdays,.efm-month-days{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:2px;text-align:center}
+.efm-weekdays span{font-size:.8rem;color:var(--muted);padding:.35rem 0}
+.efm-month-days button[aria-current=date]{border-color:var(--red)}
+.efm-month-days button[aria-pressed=true]{background:var(--red);color:#fff}
+.efm-month-days button:hover{background:var(--pale);color:var(--red)}
+#efm-calendar-dialog footer{margin-top:.7rem;padding-top:.7rem;border-top:1px solid var(--line)}
