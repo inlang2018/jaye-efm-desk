@@ -1,0 +1,321 @@
+{
+  "schema": 1,
+  "version": "2678e14f08b84891",
+  "coverage": [
+    13.345,
+    52.49,
+    13.404,
+    52.529
+  ],
+  "geoSource": {
+    "type": "OSM PBF, Geofabrik Berlin",
+    "retrievedUTC": "2026-12-03",
+    "source": "https://download.geofabrik.de/europe/germany/berlin/berlin-261201.osm.pbf",
+    "latestURL": "https://download.geofabrik.de/europe/germany/berlin-latest.osm.pbf",
+    "lastModifiedUTC": "2026-12-02T01:45:55Z",
+    "originalBytes": 100377698,
+    "originalSHA256": "83908799bd9fe7bbd3a682825f4150916e4c7e7107ee37e70cc4400f5adb7f2e",
+    "publishedMD5": "88bab3ea39e8c5dae7974820963fe12b",
+    "upstreamMD5Matched": true,
+    "provider": "https://download.geofabrik.de/europe/germany/berlin.html",
+    "copyright": "© OpenStreetMap contributors",
+    "license": "Open Data Commons Open Database License (ODbL) version 1.0",
+    "licenseTerms": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "attributionLink": "https://www.openstreetmap.org/copyright",
+    "licenseScope": "The included OSM source extract and transformed graph, vector buildings, parks, water and roads and associated OSM way/node metadata are distributed under ODbL 1.0. This distribution includes machine-readable derived layers and the extraction/build method. Rendered works display the OpenStreetMap credit.",
+    "bbox": [
+      13.345,
+      52.49,
+      13.404,
+      52.529
+    ],
+    "center": [
+      13.3745,
+      52.5095
+    ],
+    "coverage": "Approximately 4.0 × 4.34 km, including a margin around the 3 km task area. Routes operate only inside the stored graph.",
+    "instructions": "Extract with python extract_source.py berlin-latest.osm.pbf potsdamer-raw.osm.pbf; build with python process_geo.py potsdamer-raw.osm.pbf ../app/public/desk/map11-data; Python 3.12 dependencies osmium and shapely. The smaller raw PBF preserves original feature IDs, geometry, references and tags.",
+    "filters": [
+      "Intersections use shared OSM node IDs; visually crossing lines never produce an artificial junction.",
+      "Outdoor footways, paths, pedestrian streets, steps and living streets are candidates, plus ways explicitly permitting walking. Closed areas do not create synthetic diagonals.",
+      "Private, restricted, conditional, indoor, unknown-barrier, locked and crossing=no nodes/ways are excluded conservatively. Mapped crossing segments share original junctions. foot:forward/backward and oneway:foot constrain directions; motor-vehicle oneway does not imply foot restrictions.",
+      "Bridge, tunnel, layer, level, crossing, steps, incline and surface tags are retained per way. Only explicit node topology links elevations. Indoor floors are excluded. No routing promise for wheelchair users, temporary works, unsurveyed restrictions or missing tags.",
+      "Building outlines and multipolygons are assembled from source and clipped, explicit height in meters only; unknown height must use illustrative extrusion. Streets and paths outside graph criteria can still be drawn.",
+      "Graph distances are spherical geodesic arc lengths in meters; coordinates WGS84. No GPS history or origin is stored."
+    ],
+    "software": {
+      "osmium": "4.3.2",
+      "shapely": "2.2.0"
+    },
+    "sourceTimestamp": "2026-12-01T20:58:13Z"
+  },
+  "graphStatus": {
+    "nodes": 31293,
+    "edges": 34170,
+    "verifiedFacilityEntrances": 0
+  },
+  "sizes": {
+    "shell": 3735565,
+    "data": 10793827,
+    "total": 14529392
+  },
+  "files": [
+    {
+      "path": "/desk/map11-data/geometry.json",
+      "bytes": 8596194,
+      "sha256": "ee9049cd08e22609c821cbeaadcab1cb7ee2a943af759c9b27f638174497c8da"
+    },
+    {
+      "path": "/desk/map11-data/graph.json",
+      "bytes": 2193069,
+      "sha256": "af5012762c931384ce7a6c6a06fb3ff6016ea2653faebf04a3f4252317584598"
+    },
+    {
+      "path": "/desk/map11-data/entrances.json",
+      "bytes": 1513,
+      "sha256": "41576698e954390f774035bd9d47adf1c8c7c816ea9ed2bcc5fc000ddaff7287"
+    },
+    {
+      "path": "/desk/map11-data/provenance.json",
+      "bytes": 3051,
+      "sha256": "3b753edc0f1333fbe000a333d01ca26c4c13c2a2f3cf8db33ffa018391ccdc05"
+    }
+  ],
+  "shellFiles": [
+    {
+      "path": "/desk/jaye.png",
+      "bytes": 34142,
+      "sha256": "a1a14ce0dc0ae9e229f04f6e5b664dd6944dd565e406401e3dfa68f40b13d369"
+    },
+    {
+      "path": "/desk",
+      "bytes": 2214,
+      "sha256": "adcdba3f7df267c9d4d6b92a834bdce2324b518503ab8668fc4e863ee8059d25"
+    },
+    {
+      "path": "/desk.webmanifest",
+      "bytes": 398,
+      "sha256": "fb896bfc8c6dca92ecc38cff83c900bdb2dde8546529dac053168e09360bed50"
+    },
+    {
+      "path": "/desk/efm-icon-32.png",
+      "bytes": 1398,
+      "sha256": "7c18b6637afdde43f0d2d55c373cfb7c741eeb598dd3e42502023d7174f3b069"
+    },
+    {
+      "path": "/desk/efm-icon-180.png",
+      "bytes": 16195,
+      "sha256": "e7b3276aac413926a4eace18619088be431217f5cf02e187730dfc5752ceaad2"
+    },
+    {
+      "path": "/desk/efm-icon-192.png",
+      "bytes": 17782,
+      "sha256": "837f9480bd3bf88c4873bd43f5b4635fde55da363fcb53cf4f903e87d71a16c0"
+    },
+    {
+      "path": "/desk/efm-icon-512.png",
+      "bytes": 62502,
+      "sha256": "29d90323972f62bbd958f73ff9a798bd4107e1bbf6b7ba6ab129927f5240182a"
+    },
+    {
+      "path": "/desk/rsvp.js",
+      "bytes": 2663,
+      "sha256": "98311203e8330c84842861d64743298c131ccb6788b374a989507d0e2f82f43a"
+    },
+    {
+      "path": "/desk/excel.js",
+      "bytes": 16900,
+      "sha256": "03e782773e4555a6d01ec5a85daeaf32d3a0b9fe70cf592c5026c1fa095bfa20"
+    },
+    {
+      "path": "/desk/style.css",
+      "bytes": 19651,
+      "sha256": "ad900614dee9f3471c9c82d81284c7990e77609679b02e36676b3bf6246d3a20"
+    },
+    {
+      "path": "/desk/icons.js",
+      "bytes": 1651,
+      "sha256": "b63a965fbd926909b577b5dffcc722a090c78ee46d196314b61ed6a1d2687408"
+    },
+    {
+      "path": "/desk/time.js",
+      "bytes": 1310,
+      "sha256": "c510a606fe143f0720532c3c1d2ef22675693f4bf6a281bce681b2ee58f3802d"
+    },
+    {
+      "path": "/desk/calendar.js",
+      "bytes": 8730,
+      "sha256": "7c8c892317804603a58769b6ed2b35c3f84dd85778e469b86bb23ff4f7cbae6a"
+    },
+    {
+      "path": "/desk/calendar.css",
+      "bytes": 1728,
+      "sha256": "4e40886d34c2c357e94e08f3e2b0a75df32e571d2c0a438cc4bc102fbf4fa5c1"
+    },
+    {
+      "path": "/desk/radar.js",
+      "bytes": 11678,
+      "sha256": "ca187e843d4938abf1689d57cced4a3889a7d63a6f163ece6de28e082593d7a3"
+    },
+    {
+      "path": "/desk/selection.js",
+      "bytes": 2957,
+      "sha256": "3c2e9fd1ed734f756854aa07c008a4218942c5d037fee88fe808d2ee07f80ca9"
+    },
+    {
+      "path": "/desk/views.js",
+      "bytes": 29950,
+      "sha256": "008b231dca500755d27925ebf63ce3b8b7906e1ccf09af9218cb429ed64da354"
+    },
+    {
+      "path": "/desk/integration.js",
+      "bytes": 7230,
+      "sha256": "8817cd3b246dd115f8d1180cfb2fc1c7cc3a20e00f3a1115142f315bbd26537f"
+    },
+    {
+      "path": "/desk/vault.js",
+      "bytes": 5743,
+      "sha256": "4362da5f2ce46032345909155d75d0a0c57b92163fbda59b6878285688fe24e4"
+    },
+    {
+      "path": "/desk/app.js",
+      "bytes": 43228,
+      "sha256": "6b9c1fc7624969d635eea9ed855358435ad43c6b95eaaf5eb6ae51773083a400"
+    },
+    {
+      "path": "/desk/release.js",
+      "bytes": 1018,
+      "sha256": "bf9a9d6406f018204584bb87796c810a07caca65226bc057143250c4682db421"
+    },
+    {
+      "path": "/desk/preferences.js",
+      "bytes": 1155,
+      "sha256": "7bfdcc7ab215463cbebb5ca3082b276cf14f7d68f4006ac78840aaeb102aad05"
+    },
+    {
+      "path": "/desk/admin-settings.js",
+      "bytes": 5242,
+      "sha256": "c26ea8fc6442f55b0d6d585bccde936e881b4b917975111eca968e13f64a51d5"
+    },
+    {
+      "path": "/desk/alerts.js",
+      "bytes": 10679,
+      "sha256": "341e7511f2c291a18e4b43f5c2c741613b16a921344ba078e6a4a9be9a7d7327"
+    },
+    {
+      "path": "/desk/alerts.css",
+      "bytes": 1468,
+      "sha256": "49cc9643f44862b0d4484f0c68b632c37f9f36bca6e469fdec7693e404f5e84b"
+    },
+    {
+      "path": "/desk/notification-settings.js",
+      "bytes": 2394,
+      "sha256": "22d108e8d0a4197be111e5092ff5f15fe22154a00a034384103c7729f9ef244d"
+    },
+    {
+      "path": "/desk/viewer-management.js",
+      "bytes": 4968,
+      "sha256": "fe1b0f00e56fa614c20c1834415f35ce3502a30dc77779ef32cff46d57bc906c"
+    },
+    {
+      "path": "/desk/catalog.js",
+      "bytes": 3255,
+      "sha256": "2062f123a021f029a11575928a96601f9d9c9a03c44560ce1d34ef701d372007"
+    },
+    {
+      "path": "/desk/wikidata.js",
+      "bytes": 7373,
+      "sha256": "7725084626755bfae4a3833344e892981c7bb26256cfaef926f3067670dfcd26"
+    },
+    {
+      "path": "/desk/media.js",
+      "bytes": 4663,
+      "sha256": "3b4aba1a9ccf1e8d94d6b30a999911ab07a5abf369a6767a1dea127f6f42230a"
+    },
+    {
+      "path": "/desk/venue-map.js",
+      "bytes": 22545,
+      "sha256": "776881f76aa43210f97a96d72e12f0d225f51158a402ce142bec3e73b89ef3dd"
+    },
+    {
+      "path": "/desk/map11-store.js",
+      "bytes": 6871,
+      "sha256": "bece24ab712d2ea850ec87e96de743255ad4cfccaf0178089bc97a004572ebbd"
+    },
+    {
+      "path": "/desk/map11-render.js",
+      "bytes": 21006,
+      "sha256": "1aeae20b3f1b5806c1207af9d2f45643d84fde2932c71d36ce16d50d50628a5a"
+    },
+    {
+      "path": "/desk/map11-route.js",
+      "bytes": 9070,
+      "sha256": "b5ca957b79098260bed19d7ed4574e574b9c279ace39cb13d14ecfa4c4935aa2"
+    },
+    {
+      "path": "/desk/map11-ui.js",
+      "bytes": 16529,
+      "sha256": "b46098b355760827637fccca02fe817303646b15cb985a30ec8fbb510ac3ae49"
+    },
+    {
+      "path": "/desk/official-directory.js",
+      "bytes": 2147,
+      "sha256": "21838b6aade6e63ea5052ee538a9e4d6513f61a229b0a138fdbc0b0463496f62"
+    },
+    {
+      "path": "/desk/official-venues.json",
+      "bytes": 33946,
+      "sha256": "92a11cf123b37f36473414fe1d85594bc96300321e2cbee7e8cb79ea3ad6f406"
+    },
+    {
+      "path": "/desk/east-geometry.json",
+      "bytes": 1514472,
+      "sha256": "81fc1eb95ef1e1d2e83d414e0ad60a889c548e98f1ae704cfd928c63cd9683de"
+    },
+    {
+      "path": "/desk/east-graph.json",
+      "bytes": 389710,
+      "sha256": "be3c7a0100b337b8e73a42b4d64a9022874099073658654744bd4c7a6a41172b"
+    },
+    {
+      "path": "/desk/map11.css",
+      "bytes": 4860,
+      "sha256": "71c203b0c71fd248f6bfa781f753846b99c60bc7e27e18df5e95c4616d373717"
+    },
+    {
+      "path": "/desk/map11-render.css",
+      "bytes": 388,
+      "sha256": "f363b636c0d3d1c27954721b02aa1c6b42df8b55fe5c76ca5c01d8a99332ceb7"
+    },
+    {
+      "path": "/desk/venue-form.js",
+      "bytes": 10920,
+      "sha256": "01046431013312144f3c36e07a20553f044d61b5b4c4aa232557865b6641a34d"
+    },
+    {
+      "path": "/desk/venue-master.json",
+      "bytes": 11840,
+      "sha256": "21dafa2befce562e1ebaf57407e63d0eb7d88a29581a71927c6c3554474d20e4"
+    },
+    {
+      "path": "/desk/efm-venue-map.jpg",
+      "bytes": 463831,
+      "sha256": "46b5aa9a00b294aa65be814b9f62435c8177354264d023aac80f90e15bef4237"
+    },
+    {
+      "path": "/desk/efm-logo.png",
+      "bytes": 56796,
+      "sha256": "40e8323c3d7227debba5f2dba31aa76a79cc05787a92e239ec61e8e863b80ec8"
+    },
+    {
+      "path": "/desk/berlin-central.svg",
+      "bytes": 782426,
+      "sha256": "497c237912c20a3f9c5fb7fc7566f4b3ccb84f83407540a9692b0764531add47"
+    },
+    {
+      "path": "/desk/world-outline.svg",
+      "bytes": 57943,
+      "sha256": "9f818809602cf520f13ed4935f75722d670f4880774966fb34aa385505190bdc"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "checked": "2026-12-03",
+  "byVenue": {
+    "efm-cinemaxx": {
+      "status": "UNVERIFIED",
+      "entranceId": null,
+      "point": null,
+      "nodeId": null,
+      "reason": "EFM은 Voxstraße 입구를 안내합니다. 해당 건물의 출입문과 보행로 사이에 확인된 연결 구간이 없습니다."
+    },
+    "efm-gropius": {
+      "status": "UNVERIFIED",
+      "entranceId": null,
+      "point": null,
+      "nodeId": null,
+      "reason": "박물관 북측 주출입문과 EFM 남측 안내 지점이 구분됩니다. 상영관 방문객용 입구와 보행로 연결을 확인 중입니다."
+    },
+    "efm-level2": {
+      "status": "UNVERIFIED",
+      "entranceId": null,
+      "point": null,
+      "nodeId": null,
+      "reason": "Gropius Bau 2층 시설입니다. 2027년 관람객용 건물 입구와 보행로 연결을 확인 중입니다."
+    },
+    "efm-cinemobile": {
+      "status": "UNVERIFIED",
+      "entranceId": null,
+      "point": null,
+      "nodeId": null,
+      "reason": "Gropius Park 등록 출입구 인근의 임시 상영 시설입니다. 2027년 승차·입장 지점의 정확한 좌표가 확인되지 않았습니다."
+    },
+    "efm-marriott": {
+      "status": "UNVERIFIED",
+      "entranceId": null,
+      "point": null,
+      "nodeId": null,
+      "reason": "호텔 1번지 출입문은 지도에 등록돼 있습니다. 광장 보행로에서 이 출입문까지 이어지는 보행 구간이 확인되지 않았습니다."
+    }
+  }
+}

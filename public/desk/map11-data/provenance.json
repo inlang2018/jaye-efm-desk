@@ -1,0 +1,42 @@
+{
+  "type": "OSM PBF, Geofabrik Berlin",
+  "retrievedUTC": "2026-12-03",
+  "source": "https://download.geofabrik.de/europe/germany/berlin/berlin-261201.osm.pbf",
+  "latestURL": "https://download.geofabrik.de/europe/germany/berlin-latest.osm.pbf",
+  "lastModifiedUTC": "2026-12-02T01:45:55Z",
+  "originalBytes": 100377698,
+  "originalSHA256": "83908799bd9fe7bbd3a682825f4150916e4c7e7107ee37e70cc4400f5adb7f2e",
+  "publishedMD5": "88bab3ea39e8c5dae7974820963fe12b",
+  "upstreamMD5Matched": true,
+  "provider": "https://download.geofabrik.de/europe/germany/berlin.html",
+  "copyright": "© OpenStreetMap contributors",
+  "license": "Open Data Commons Open Database License (ODbL) version 1.0",
+  "licenseTerms": "https://opendatacommons.org/licenses/odbl/1-0/",
+  "attributionLink": "https://www.openstreetmap.org/copyright",
+  "licenseScope": "The included OSM source extract and transformed graph, vector buildings, parks, water and roads and associated OSM way/node metadata are distributed under ODbL 1.0. This distribution includes machine-readable derived layers and the extraction/build method. Rendered works display the OpenStreetMap credit.",
+  "bbox": [
+    13.345,
+    52.49,
+    13.404,
+    52.529
+  ],
+  "center": [
+    13.3745,
+    52.5095
+  ],
+  "coverage": "Approximately 4.0 × 4.34 km, including a margin around the 3 km task area. Routes operate only inside the stored graph.",
+  "instructions": "Extract with python extract_source.py berlin-latest.osm.pbf potsdamer-raw.osm.pbf; build with python process_geo.py potsdamer-raw.osm.pbf ../app/public/desk/map11-data; Python 3.12 dependencies osmium and shapely. The smaller raw PBF preserves original feature IDs, geometry, references and tags.",
+  "filters": [
+    "Intersections use shared OSM node IDs; visually crossing lines never produce an artificial junction.",
+    "Outdoor footways, paths, pedestrian streets, steps and living streets are candidates, plus ways explicitly permitting walking. Closed areas do not create synthetic diagonals.",
+    "Private, restricted, conditional, indoor, unknown-barrier, locked and crossing=no nodes/ways are excluded conservatively. Mapped crossing segments share original junctions. foot:forward/backward and oneway:foot constrain directions; motor-vehicle oneway does not imply foot restrictions.",
+    "Bridge, tunnel, layer, level, crossing, steps, incline and surface tags are retained per way. Only explicit node topology links elevations. Indoor floors are excluded. No routing promise for wheelchair users, temporary works, unsurveyed restrictions or missing tags.",
+    "Building outlines and multipolygons are assembled from source and clipped, explicit height in meters only; unknown height must use illustrative extrusion. Streets and paths outside graph criteria can still be drawn.",
+    "Graph distances are spherical geodesic arc lengths in meters; coordinates WGS84. No GPS history or origin is stored."
+  ],
+  "software": {
+    "osmium": "4.3.2",
+    "shapely": "2.2.0"
+  },
+  "sourceTimestamp": "2026-12-01T20:58:13Z"
+}
