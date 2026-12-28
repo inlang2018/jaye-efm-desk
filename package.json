@@ -1,0 +1,23 @@
+{
+  "name": "jaye-efm-desk",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build-map11-manifest.mjs",
+    "deploy": "wrangler d1 migrations apply DB --remote && wrangler deploy",
+    "dev": "wrangler dev"
+  },
+  "devDependencies": {
+    "wrangler": "4.177.0"
+  },
+  "cloudflare": {
+    "bindings": {
+      "DB": {
+        "description": "Jaye 계정에서 새 빈 데이터베이스를 생성하세요."
+      },
+      "JAYE_ADMIN_PASSWORD": {
+        "description": "Jaye 관리자만 사용할 새 비밀번호를 지정하세요. 16~256자이며 계정 로그인 비밀번호와 다르게 설정하고 비공개로 보관하세요."
+      }
+    }
+  }
+}
